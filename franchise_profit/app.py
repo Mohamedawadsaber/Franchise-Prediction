@@ -19,7 +19,8 @@ st.markdown("""
 
 
 def money(v):
-    return f"⁦{'-' if v < 0 else ''}${abs(v):,.0f}⁩"
+    sign = "-" if v < 0 else ""
+    return f"\u2066{sign}${abs(v):,.0f}\u2069"
 
 
 def sample_data():
